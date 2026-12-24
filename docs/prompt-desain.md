@@ -123,27 +123,48 @@ Buat versi mobile lebar 360px untuk halaman Beranda, Katalog Komoditas, Detail K
 - Tidak ada bagian yang harus digeser ke samping. Tombol minimal setinggi 44px dan teks isi minimal 16px.
 ```
 
-## Contoh prompt revisi
+## Prompt revisi
 
-Pilih atau ubah sesuai kekurangan yang benar-benar terlihat pada hasil Stitch.
+Disusun setelah memeriksa hasil Prompt 1 sampai 7.
+
+### Revisi 1: samakan data dan kartu di halaman publik
 
 ```text
-Pada kartu komoditas, buat label blok kebun lebih mudah dibaca: latar #E3B23C, teks #1C2A1E, dan letaknya sama di semua kartu. Jangan ubah bagian lain.
+Perbaiki ketidaksamaan berikut di halaman yang sudah ada. Jangan membuat halaman baru dan jangan mengubah bagian lain.
+
+1. Beranda desktop: samakan 4 kartu komoditas dengan kartu di halaman Katalog Komoditas. Kategori Jahe Merah ditulis "Tanaman obat", bukan "Biofarmaka". Kategori Padi Ciherang ditulis "Tanaman pangan". Label status tanam memakai ikon kecil yang sama seperti di Katalog.
+2. Semua halaman mobile: alamat, email, dan telepon di footer harus sama persis dengan footer desktop, yaitu "Jl. Ahmad Yani Km. 36, Banjarbaru, Kalimantan Selatan 70714", "info@ipmeratus.ac.id", dan "(0511) 477-2180".
 ```
 
-```text
-Pada Beranda, kurangi tinggi hero supaya judul bagian "Komoditas kebun percobaan" sudah terlihat di layar 1366x768 tanpa menggulir. Jangan ubah bagian lain.
-```
+### Revisi 2: sesuaikan halaman admin dengan hak akses dan aturan data
 
 ```text
-Samakan header, footer, warna, dan ukuran judul di semua halaman publik dengan halaman Beranda.
+Perbaiki halaman admin yang sudah ada (Dasbor, Daftar Komoditas, Formulir Komoditas). Jangan membuat halaman baru dan jangan mengubah tata letaknya.
+
+1. Aplikasi hanya punya dua role: Admin dan Editor. Ganti label role "Pengelola Konten" di samping nama pengguna menjadi "Admin", karena menu yang tampil adalah menu lengkap milik Admin.
+2. Formulir Komoditas: luas tanam boleh 0. Ubah contoh kesalahannya menjadi isian "-5" dengan pesan "Luas tanam minimal 0."
+3. Formulir Komoditas: ganti keterangan foto menjadi "Format JPG, PNG, atau WebP. Ukuran maksimal 2 MB."
+```
+
+### Revisi 3: hilangkan ruang kosong di detail komoditas
+
+```text
+Pada halaman desktop Detail Komoditas: Padi Ciherang, separuh kanan kartu "Catatan budidaya dan pengamatan lapangan" kosong. Ubah judulnya menjadi "Deskripsi". Hilangkan kotak kartunya, lalu letakkan judul di kolom kiri dan isi teks di kolom kanan yang lebih lebar, dengan ukuran huruf 18px dan panjang baris maksimal 70 karakter. Tepi kiri judul sejajar dengan foto. Jangan membuat halaman baru dan jangan mengubah bagian lain.
 ```
 
 ## Catatan revisi
 
-Diisi setelah prompt dijalankan di Stitch. Minimal dua revisi.
+Proyek Stitch: "Portal Kampus Pertanian Meratus". Hasil akhirnya 22 layar: 16 desktop dan 6 mobile. Tangkapan layar ada di `docs/screenshots/stitch/`, dan keadaan sebelum revisi di `docs/screenshots/stitch/sebelum-revisi/`.
 
 | No | Tanggal | Halaman | Masalah yang terlihat | Prompt revisi | Hasil |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | 24 Des 2026 | Beranda desktop, semua footer mobile | Jahe Merah tertulis "Biofarmaka" di Beranda, tetapi "Tanaman obat" di Katalog. Status tanam di Beranda tanpa ikon. Alamat di footer mobile berbeda dari desktop. | Revisi 1 | Kategori dan ikon status di Beranda sama dengan Katalog. Alamat, email, dan telepon di footer mobile sama dengan desktop. |
+| 2 | 24 Des 2026 | Dasbor, Daftar Komoditas, Formulir Komoditas | Role tertulis "Pengelola Konten", padahal PRD hanya punya Admin dan Editor. Contoh kesalahan formulir menolak luas 0. Keterangan foto tidak menyebut WebP. | Revisi 2 | Role menjadi "Admin". Contoh kesalahan menjadi "-5" dengan pesan "Luas tanam minimal 0." Keterangan foto menyebut JPG, PNG, WebP, dan batas 2 MB. |
+| 3 | 24 Des 2026 | Detail Komoditas desktop | Separuh kanan kartu deskripsi kosong. | Revisi 3 | Kartu dihapus. Judul "Deskripsi" di kolom kiri dan isinya di kolom kanan. |
+
+### Perbedaan yang diselesaikan saat membuat kode
+
+- Foto contoh dari Stitch memuat papan nama kampus lain: "UNLAM" di foto utama Beranda dan "UGM" di foto perpustakaan. Foto itu tidak dipakai di web.
+- Daftar berita menampilkan 6 berita per halaman. Yang berlaku adalah 9, sesuai PRD.
+- Status Jagung Manis dan nama program studi berbeda antara versi desktop dan mobile. Di web, keduanya berasal dari database.
+- Judul di Detail Komoditas mobile masih "Catatan lapangan". Di web, judulnya "Deskripsi" untuk semua ukuran layar.
