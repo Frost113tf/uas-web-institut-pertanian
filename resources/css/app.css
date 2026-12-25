@@ -13,6 +13,7 @@
     --color-latar: #f7f8f2;
     --color-teks: #1c2a1e;
     --color-garis: #d8ddcf;
+    --color-bahaya: #b3261e;
 }
 
 @layer base {
@@ -66,5 +67,47 @@
 
     .isian {
         @apply min-h-11 w-full rounded border border-garis bg-white px-3 py-2 text-base;
+    }
+
+    .isian[aria-invalid='true'] {
+        @apply border-bahaya;
+    }
+
+    .tombol-bahaya {
+        @apply border-bahaya bg-bahaya text-white hover:opacity-90;
+    }
+
+    .tautan-bahaya {
+        @apply cursor-pointer font-semibold text-bahaya underline-offset-4 hover:underline;
+    }
+
+    /* Tabel admin. Di layar kecil setiap baris menjadi kartu, dan nama kolom diambil dari data-label. */
+    .tabel {
+        @apply w-full text-left max-md:block;
+    }
+
+    .tabel thead {
+        @apply border-b border-garis bg-latar max-md:sr-only;
+    }
+
+    .tabel tbody {
+        @apply divide-y divide-garis max-md:block;
+    }
+
+    .tabel tr {
+        @apply max-md:block max-md:p-4;
+    }
+
+    .tabel th {
+        @apply px-4 py-3 text-sm font-semibold text-tanah;
+    }
+
+    .tabel td {
+        @apply max-md:flex max-md:items-center max-md:justify-between max-md:gap-4 max-md:py-1.5 md:px-4 md:py-3;
+    }
+
+    .tabel td[data-label]::before {
+        content: attr(data-label);
+        @apply shrink-0 text-sm font-semibold text-tanah md:hidden;
     }
 }

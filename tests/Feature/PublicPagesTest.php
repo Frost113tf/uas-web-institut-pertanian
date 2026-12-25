@@ -2,11 +2,15 @@
 
 namespace Tests\Feature;
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Storage;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 class PublicPagesTest extends TestCase
 {
+    use RefreshDatabase;
+
     #[DataProvider('publicPages')]
     public function test_halaman_publik_terbuka(string $url, string $text): void
     {
@@ -33,6 +37,9 @@ class PublicPagesTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+
+        Storage::fake();
+        $this->seed();
 
         // Masa berlaku pengumuman bergantung pada tanggal, jadi tanggalnya dikunci.
         $this->travelTo('2026-12-25 10:00');

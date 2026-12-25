@@ -27,7 +27,7 @@
             <section class="kartu p-5 md:p-8">
                 <h2 class="text-2xl">Misi</h2>
                 <ol class="mt-3 list-decimal space-y-3 pl-5">
-                    @foreach (preg_split('/\R/', trim($settings['mission'])) as $mission)
+                    @foreach (preg_split('/\R+/', trim($settings['mission'])) as $mission)
                         <li>{{ $mission }}</li>
                     @endforeach
                 </ol>

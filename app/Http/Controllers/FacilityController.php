@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Support\SampleData;
+use App\Models\Facility;
 use Illuminate\View\View;
 
 class FacilityController extends Controller
@@ -10,7 +10,7 @@ class FacilityController extends Controller
     public function index(): View
     {
         return view('public.facilities.index', [
-            'facilities' => SampleData::facilities(),
+            'facilities' => Facility::orderBy('sort_order')->orderBy('id')->get(),
         ]);
     }
 }

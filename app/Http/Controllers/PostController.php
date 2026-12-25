@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Support\SampleData;
+use App\Models\Post;
 use Illuminate\View\View;
 
 class PostController extends Controller
@@ -10,14 +10,14 @@ class PostController extends Controller
     public function index(): View
     {
         return view('public.posts.index', [
-            'posts' => SampleData::paginate(SampleData::posts(), 9),
+            'posts' => Post::published()->latest('published_at')->paginate(9)->withQueryString(),
         ]);
     }
 
     public function show(string $slug): View
     {
-        $post = SampleData::posts()->firstWhere('slug', $slug) ?? abort(404);
-
-        return view('public.posts.show', ['post' => $post]);
+        return view('public.posts.show', [
+            'post' => Post::published()->with('user')->where('slug', $slug)->firstOrFail(),
+        ]);
     }
 }

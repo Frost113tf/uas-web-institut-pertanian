@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Support\SampleData;
+use App\Models\StudyProgram;
 use Illuminate\View\View;
 
 class StudyProgramController extends Controller
@@ -10,17 +10,17 @@ class StudyProgramController extends Controller
     public function index(): View
     {
         return view('public.study-programs.index', [
-            'studyPrograms' => SampleData::studyPrograms(),
+            'studyPrograms' => StudyProgram::orderBy('id')->get(),
         ]);
     }
 
     public function show(string $slug): View
     {
-        $studyProgram = SampleData::studyPrograms()->firstWhere('slug', $slug) ?? abort(404);
+        $studyProgram = StudyProgram::where('slug', $slug)->firstOrFail();
 
         return view('public.study-programs.show', [
             'studyProgram' => $studyProgram,
-            'commodities' => SampleData::commodities()->where('study_program', $studyProgram->name),
+            'commodities' => $studyProgram->commodities()->published()->orderBy('name')->get(),
         ]);
     }
 }

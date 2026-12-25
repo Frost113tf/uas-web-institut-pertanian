@@ -2,7 +2,11 @@
 
 namespace App\Http\Controllers;
 
-use App\Support\SampleData;
+use App\Models\Announcement;
+use App\Models\Commodity;
+use App\Models\Facility;
+use App\Models\Post;
+use App\Models\StudyProgram;
 use Illuminate\View\View;
 
 class HomeController extends Controller
@@ -10,11 +14,12 @@ class HomeController extends Controller
     public function __invoke(): View
     {
         return view('public.home', [
-            'commodities' => SampleData::commodities()->take(4),
-            'posts' => SampleData::posts()->take(3),
-            'announcements' => SampleData::activeAnnouncements()->take(3),
-            'studyPrograms' => SampleData::studyPrograms(),
-            'facilities' => SampleData::facilities()->take(4),
+            // Komoditas yang terakhir diperbarui staf kebun tampil lebih dulu.
+            'commodities' => Commodity::published()->latest('updated_at')->latest('id')->take(4)->get(),
+            'posts' => Post::published()->latest('published_at')->take(3)->get(),
+            'announcements' => Announcement::published()->active()->latest('published_at')->take(3)->get(),
+            'studyPrograms' => StudyProgram::orderBy('id')->get(),
+            'facilities' => Facility::orderBy('sort_order')->orderBy('id')->take(4)->get(),
         ]);
     }
 }

@@ -10,7 +10,7 @@
         <div class="mx-auto max-w-3xl">
             <h1 class="text-3xl md:text-4xl">{{ $post->title }}</h1>
             <p class="mt-3 text-tanah">
-                <time datetime="{{ $post->published_at->toDateString() }}">{{ $post->published_at->translatedFormat('j F Y') }}</time>, oleh {{ $post->author }}
+                <time datetime="{{ $post->published_at->toDateString() }}">{{ $post->published_at->translatedFormat('j F Y') }}</time>, oleh {{ $post->user?->name ?? 'Humas '.config('app.name') }}
             </p>
             <x-photo :src="$post->image_url" alt="" class="mt-6 aspect-video rounded-md" />
             <x-paragraphs :text="$post->body" class="mt-6 text-lg" />

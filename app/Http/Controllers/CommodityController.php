@@ -4,9 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Enums\CommodityCategory;
 use App\Enums\GrowthStatus;
-use App\Support\SampleData;
+use App\Models\Commodity;
 use Illuminate\Http\Request;
-use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 class CommodityController extends Controller
@@ -20,15 +19,17 @@ class CommodityController extends Controller
         $category = CommodityCategory::tryFrom($input['kategori'] ?? '');
         $status = GrowthStatus::tryFrom($input['status'] ?? '');
 
-        $commodities = SampleData::commodities()
-            ->when($keyword !== '', fn ($items) => $items->filter(
-                fn (object $item) => Str::contains("{$item->name}|{$item->latin_name}|{$item->variety}", $keyword, ignoreCase: true)
-            ))
-            ->when($category, fn ($items) => $items->where('category', $category))
-            ->when($status, fn ($items) => $items->where('growth_status', $status));
+        $commodities = Commodity::published()
+            ->when($keyword !== '', fn ($query) => $query->search($keyword, ['name', 'latin_name', 'variety']))
+            ->when($category, fn ($query) => $query->where('category', $category))
+            ->when($status, fn ($query) => $query->where('growth_status', $status))
+            ->orderBy('name')
+            ->orderBy('id')
+            ->paginate(12)
+            ->withQueryString();
 
         return view('public.commodities.index', [
-            'commodities' => SampleData::paginate($commodities, 12),
+            'commodities' => $commodities,
             'keyword' => $keyword,
             'category' => $category,
             'status' => $status,
@@ -37,15 +38,16 @@ class CommodityController extends Controller
 
     public function show(string $slug): View
     {
-        $commodities = SampleData::commodities();
-        $commodity = $commodities->firstWhere('slug', $slug) ?? abort(404);
+        $commodity = Commodity::published()->with('studyProgram')->where('slug', $slug)->firstOrFail();
 
         return view('public.commodities.show', [
             'commodity' => $commodity,
-            'related' => $commodities
+            'related' => Commodity::published()
                 ->where('category', $commodity->category)
-                ->where('slug', '!=', $commodity->slug)
-                ->take(3),
+                ->whereKeyNot($commodity->id)
+                ->orderBy('name')
+                ->take(3)
+                ->get(),
         ]);
     }
 }
