@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Komoditas (Pengelola Situs) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- MENU SAMPING -->
+    <aside class="w-60 shrink-0 bg-surface-card border-r border-outline min-h-screen flex flex-col">
+      <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight">IP Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah">Pengelola Situs</span>
+        </div>
+      </div>
+
+      <nav aria-label="Menu pengelola" class="p-3 flex flex-col gap-1 flex-1 text-left">
+        <a href="../admin-dasbor/AdminDasbor.html" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-md">Dasbor</span>
+        </a>
+        <a href="#berita" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">newspaper</span>
+          <span data-design-text-token="label-md">Berita</span>
+        </a>
+        <a href="#pengumuman" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">campaign</span>
+          <span data-design-text-token="label-md">Pengumuman</span>
+        </a>
+        <a href="AdminKomoditas.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-md">Komoditas</span>
+        </a>
+        <a href="#program-studi" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">school</span>
+          <span data-design-text-token="label-md">Program studi</span>
+        </a>
+        <a href="#fasilitas" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">domain</span>
+          <span data-design-text-token="label-md">Fasilitas</span>
+        </a>
+        <a href="#pengaturan" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-md">Pengaturan</span>
+        </a>
+        <a href="#pengguna" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">group</span>
+          <span data-design-text-token="label-md">Pengguna</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- AREA KONTEN -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- BAGIAN ATAS -->
+      <header class="h-16 bg-surface-card border-b border-outline px-6 flex items-center justify-between gap-4">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-left">Komoditas</h1>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5 text-left">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Rudi Hartono</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+          </div>
+          <a
+            href="../admin-login/AdminLogin.html"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Keluar</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- ISI HALAMAN -->
+      <main class="flex-1 p-6 flex flex-col gap-5 text-left">
+
+        <!-- PESAN BERHASIL -->
+        <div id="status-banner" role="status" class="flex items-center justify-between gap-3 px-4 py-3 rounded-DEFAULT bg-primary-container border border-primary/30 text-on-primary-container">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Komoditas disimpan</span>
+          </div>
+          <button
+            type="button"
+            onclick="document.getElementById('status-banner').hidden = true"
+            aria-label="Tutup pesan"
+            class="p-1 rounded-sm hover:bg-primary/10 text-on-primary-container transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- BARIS PENCARIAN & TOMBOL TAMBAH -->
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <form class="flex items-center gap-2 flex-1 max-w-md" onsubmit="return false;">
+            <div class="relative flex-1">
+              <span class="material-symbols-outlined text-body-md text-cokelat-tanah absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input
+                type="search"
+                aria-label="Cari komoditas"
+                placeholder="Cari nama komoditas atau kode blok..."
+                class="w-full pl-9 pr-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+          </form>
+
+          <a
+            href="../admin-komoditas-form/AdminKomoditasForm.html"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-DEFAULT bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Tambah komoditas</span>
+          </a>
+        </div>
+
+        <!-- TABEL KOMODITAS -->
+        <div class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface border-b border-outline">
+              <tr>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah w-20">Foto</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Nama</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Kategori</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah w-24">Blok</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Status tanam</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah w-28">Publikasi</th>
+                <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah text-right w-36">Aksi</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-subtle">
+              <!-- Baris 1 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_padi_ciherang.jpg" alt="Padi Ciherang" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Padi Ciherang</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Oryza sativa</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman pangan</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-03</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                    <span>Siap panen</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Cabai Rawit (Blok B-01)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 2 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_cabai_rawit.jpg" alt="Cabai Rawit" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Cabai Rawit</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Capsicum frutescens</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Hortikultura</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">B-01</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                    <span>Masa tumbuh</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Cabai Rawit (Blok B-01)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 3 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_jahe_merah.jpg" alt="Jahe Merah" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Jahe Merah</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Zingiber officinale</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman obat</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">C-04</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+                    <span>Pembibitan</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Jahe Merah (Blok C-04)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 4 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_karet.jpg" alt="Karet" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Karet</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Hevea brasiliensis</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Perkebunan</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">D-02</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                    <span>Masa tumbuh</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Karet (Blok D-02)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 5 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_jagung_manis.jpg" alt="Jagung Manis" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Jagung Manis</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Zea mays saccharata</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman pangan</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-07</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                    <span>Siap panen</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm">Draf</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Jagung Manis (Blok A-07)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 6 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_kedelai_hitam.jpg" alt="Kedelai Hitam" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Kedelai Hitam</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Glycine max</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman pangan</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-11</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">inventory_2</span>
+                    <span>Selesai panen</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Kedelai Hitam (Blok A-11)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 7 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_tomat_cherry.jpg" alt="Tomat Cherry" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Tomat Cherry</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Solanum lycopersicum</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Hortikultura</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">B-05</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                    <span>Siap panen</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Tomat Cherry (Blok B-05)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+
+              <!-- Baris 8 -->
+              <tr class="hover:bg-surface transition-colors duration-state-change">
+                <td class="py-2.5 px-4">
+                  <img src="../../images/komoditas_kopi_liberika.jpg" alt="Kopi Liberika" class="w-12 h-9 object-cover rounded-sm border border-outline-subtle">
+                </td>
+                <td class="py-2.5 px-4">
+                  <div class="font-title text-title-md text-on-surface leading-snug">Kopi Liberika</div>
+                  <div class="font-body text-body-sm italic text-cokelat-tanah">Coffea liberica</div>
+                </td>
+                <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Perkebunan</td>
+                <td class="py-2.5 px-4">
+                  <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">D-05</span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+                    <span>Pembibitan</span>
+                  </span>
+                </td>
+                <td class="py-2.5 px-4">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm">Draf</span>
+                </td>
+                <td class="py-2.5 px-4 text-right whitespace-nowrap">
+                  <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="font-label text-label-md text-primary hover:text-primary-hover mr-3">Ubah</a>
+                  <button type="button" onclick="openDeleteModal('Kopi Liberika (Blok D-05)')" class="font-label text-label-md text-error hover:underline">Hapus</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- PAGINASI -->
+        <div class="flex items-center justify-between gap-4 pt-1">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-cokelat-tanah">Menampilkan 1–8 dari 16 komoditas</p>
+          <nav aria-label="Paginasi daftar komoditas" class="flex items-center gap-1.5">
+            <span class="px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline text-on-surface-muted font-label text-label-md">Sebelumnya</span>
+            <a href="#hal-1" aria-current="page" class="px-3 py-1.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md">1</a>
+            <a href="#hal-2" class="px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change">2</a>
+            <a href="#hal-2" class="px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change">Berikutnya</a>
+          </nav>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- DIALOG KONFIRMASI HAPUS -->
+  <div id="delete-dialog" role="dialog" aria-modal="true" aria-labelledby="delete-dialog-title" class="fixed inset-0 z-50 flex items-center justify-center bg-on-surface/50 p-4">
+    <div class="w-full max-w-md bg-surface-card border border-outline rounded-DEFAULT p-6 flex flex-col gap-4 text-left">
+      <div class="flex items-start gap-3">
+        <span class="w-9 h-9 rounded-DEFAULT bg-surface border border-error/30 text-error inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+        </span>
+        <div class="flex flex-col gap-1">
+          <h2 id="delete-dialog-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Hapus komoditas?</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+            Apakah Anda yakin ingin menghapus <strong id="delete-target-name" class="text-on-surface">Cabai Rawit (Blok B-01)</strong>? Data yang sudah dihapus tidak dapat dikembalikan.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-3 pt-2">
+        <button
+          type="button"
+          onclick="closeDeleteModal()"
+          class="px-4 py-2 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change"
+        >
+          Batal
+        </button>
+        <button
+          type="button"
+          onclick="closeDeleteModal()"
+          class="px-4 py-2 rounded-DEFAULT bg-error hover:opacity-90 text-on-error font-label text-label-md transition-opacity duration-state-change"
+        >
+          Hapus
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openDeleteModal(name) {
+      document.getElementById('delete-target-name').textContent = name;
+      document.getElementById('delete-dialog').hidden = false;
+    }
+    function closeDeleteModal() {
+      document.getElementById('delete-dialog').hidden = true;
+    }
+  </script>
+</body>
+</html>

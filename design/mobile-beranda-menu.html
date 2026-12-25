@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Menu Terbuka (Mobile 360px) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- HEADER MOBILE DENGAN MENU TERBUKA -->
+  <header class="bg-surface-card border-b border-outline relative z-30">
+    <div class="px-4 h-16 flex items-center justify-between gap-2">
+      <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left min-w-0">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight truncate">Institut Pertanian Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah truncate">Kalimantan Selatan</span>
+        </div>
+      </a>
+
+      <a
+        href="../beranda-mobile/BerandaMobile.html"
+        aria-label="Tutup menu navigasi"
+        aria-expanded="true"
+        class="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-DEFAULT border border-primary bg-primary text-on-primary shrink-0"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </a>
+    </div>
+
+    <!-- PANEL MENU TERBUKA -->
+    <nav aria-label="Menu utama" class="border-t border-outline bg-surface-card px-4 py-4 flex flex-col gap-1.5 text-left">
+      <a href="../beranda-mobile/BerandaMobile.html" aria-current="page" class="min-h-[44px] px-3.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg flex items-center justify-between">
+        <span>Beranda</span>
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../profil/Profil.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Profil</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../program-studi/ProgramStudi.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Program Studi</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Komoditas</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../berita/Berita.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Berita</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../pengumuman/Pengumuman.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Pengumuman</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+      <a href="../fasilitas/Fasilitas.html" class="min-h-[44px] px-3.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center justify-between">
+        <span>Fasilitas</span>
+        <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">chevron_right</span>
+      </a>
+
+      <div class="pt-3 mt-2 border-t border-outline-subtle">
+        <a
+          href="../admin-login-mobile/AdminLoginMobile.html"
+          class="min-h-[44px] w-full px-3.5 rounded-DEFAULT border border-outline bg-surface text-on-surface font-label text-label-md inline-flex items-center justify-center gap-2"
+        >
+          <span class="material-symbols-outlined text-body-md text-cokelat-tanah" aria-hidden="true">lock</span>
+          <span>Masuk pengelola situs</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- KONTEN BERANDA DI BAWAH MENU -->
+  <main class="flex flex-col text-left">
+    <section aria-label="Pengenalan kampus" class="bg-surface-card border-b border-outline">
+      <img
+        src="../../images/hero_kebun_percobaan.jpg"
+        alt="Kebun percobaan Institut Pertanian Meratus"
+        class="w-full aspect-[4/3] object-cover"
+      >
+      <div class="px-4 py-6 flex flex-col gap-3">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface">Belajar pertanian langsung dari kebunnya</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+          Institut Pertanian Meratus memadukan pendidikan tinggi, penelitian lapangan, dan pendampingan petani di lahan percobaan Kalimantan Selatan.
+        </p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

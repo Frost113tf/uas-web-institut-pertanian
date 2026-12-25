@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dasbor Pengelola Situs — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- MENU SAMPING -->
+    <aside class="w-60 shrink-0 bg-surface-card border-r border-outline min-h-screen flex flex-col">
+      <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight">IP Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah">Pengelola Situs</span>
+        </div>
+      </div>
+
+      <nav aria-label="Menu pengelola" class="p-3 flex flex-col gap-1 flex-1 text-left">
+        <a href="#dasbor" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-md">Dasbor</span>
+        </a>
+        <a href="#berita" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">newspaper</span>
+          <span data-design-text-token="label-md">Berita</span>
+        </a>
+        <a href="#pengumuman" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">campaign</span>
+          <span data-design-text-token="label-md">Pengumuman</span>
+        </a>
+        <a href="#komoditas" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-md">Komoditas</span>
+        </a>
+        <a href="#program-studi" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">school</span>
+          <span data-design-text-token="label-md">Program studi</span>
+        </a>
+        <a href="#fasilitas" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">domain</span>
+          <span data-design-text-token="label-md">Fasilitas</span>
+        </a>
+        <a href="#pengaturan" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-md">Pengaturan</span>
+        </a>
+        <a href="#pengguna" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">group</span>
+          <span data-design-text-token="label-md">Pengguna</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- AREA KONTEN -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- BAGIAN ATAS: JUDUL + NAMA PENGGUNA, ROLE, DAN TOMBOL KELUAR -->
+      <header class="h-16 bg-surface-card border-b border-outline px-6 flex items-center justify-between gap-4">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-left">Dasbor</h1>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5 text-left">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Rudi Hartono</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+          </div>
+          <a
+            href="../admin-login/AdminLogin.html"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Keluar</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- ISI HALAMAN PADAT -->
+      <main id="dasbor" class="flex-1 p-6 flex flex-col gap-6 text-left">
+
+        <!-- 1. JUMLAH BERITA, PENGUMUMAN, DAN KOMODITAS -->
+        <section aria-label="Ringkasan konten">
+          <div class="grid grid-cols-3 gap-4">
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Jumlah berita</span>
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">18</span>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">newspaper</span>
+            </article>
+
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Jumlah pengumuman</span>
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">6</span>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">campaign</span>
+            </article>
+
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Jumlah komoditas</span>
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">16</span>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">eco</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- 2. JUMLAH KOMODITAS PER STATUS TANAM -->
+        <section aria-label="Komoditas per status tanam" class="flex flex-col gap-3">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Komoditas per status tanam</h2>
+          <div class="grid grid-cols-4 gap-4">
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-status-nursery-text">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+                  <span data-design-text-token="label-sm">Pembibitan</span>
+                </span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">4</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm tabular-nums">25%</span>
+            </article>
+
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-status-growing-text">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                  <span data-design-text-token="label-sm">Masa tumbuh</span>
+                </span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">6</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm tabular-nums">38%</span>
+            </article>
+
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-status-ready-text">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                  <span data-design-text-token="label-sm">Siap panen</span>
+                </span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">4</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm tabular-nums">25%</span>
+            </article>
+
+            <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex items-center justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-on-surface-muted">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">inventory_2</span>
+                  <span data-design-text-token="label-sm">Selesai panen</span>
+                </span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">2</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm tabular-nums">12%</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. DAFTAR KOMODITAS YANG TERAKHIR DIPERBARUI -->
+        <section aria-label="Komoditas terakhir diperbarui" class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Komoditas terakhir diperbarui</h2>
+            <a href="#komoditas" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:text-primary-hover transition-colors duration-state-change">Kelola semua komoditas</a>
+          </div>
+
+          <div class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface border-b border-outline">
+                <tr>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Blok</th>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Komoditas</th>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Kategori</th>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Status tanam</th>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Terakhir diperbarui</th>
+                  <th scope="col" class="py-2.5 px-4 font-label text-label-sm text-cokelat-tanah">Pengelola</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-subtle">
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-03</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Padi Ciherang <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Oryza sativa</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman pangan</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                      <span>Siap panen</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">23 Des 2026, 09:15</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Agroteknologi</td>
+                </tr>
+
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">B-01</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Cabai Rawit <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Capsicum frutescens</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Hortikultura</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                      <span>Masa tumbuh</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">22 Des 2026, 14:40</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Agroteknologi</td>
+                </tr>
+
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">C-04</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Jahe Merah <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Zingiber officinale</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman obat</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+                      <span>Pembibitan</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">21 Des 2026, 11:20</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Ilmu Tanah</td>
+                </tr>
+
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">D-02</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Karet <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Hevea brasiliensis</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Perkebunan</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                      <span>Masa tumbuh</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">20 Des 2026, 16:05</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Tanaman Perkebunan</td>
+                </tr>
+
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-11</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Kedelai Hitam <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Glycine max</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Tanaman pangan</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted border border-outline-subtle font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">inventory_2</span>
+                      <span>Selesai panen</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">19 Des 2026, 10:30</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Agroteknologi</td>
+                </tr>
+
+                <tr class="hover:bg-surface transition-colors duration-state-change">
+                  <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">B-04</span></td>
+                  <td class="py-2.5 px-4 font-title text-title-md text-on-surface">Tomat Dataran Rendah <span class="font-body text-body-sm italic text-cokelat-tanah ml-1">Solanum lycopersicum</span></td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface-muted">Hortikultura</td>
+                  <td class="py-2.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                      <span>Siap panen</span>
+                    </span>
+                  </td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-cokelat-tanah tabular-nums">18 Des 2026, 15:10</td>
+                  <td class="py-2.5 px-4 font-body text-body-sm text-on-surface">Agroteknologi</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+</body>
+</html>

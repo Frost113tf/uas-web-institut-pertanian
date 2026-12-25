@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda (Mobile 360px) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- HEADER MOBILE -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="px-4 h-16 flex items-center justify-between gap-2">
+      <a href="BerandaMobile.html" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left min-w-0">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight truncate">Institut Pertanian Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah truncate">Kalimantan Selatan</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        onclick="toggleMobileMenu()"
+        class="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-DEFAULT border border-outline bg-surface-card text-on-surface hover:border-primary shrink-0"
+      >
+        <span id="menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- MENU TERBUKA (INTERAKTIF) -->
+    <nav id="mobile-nav" aria-label="Menu utama" hidden class="border-t border-outline bg-surface-card px-4 py-3 flex flex-col gap-1 text-left">
+      <a href="BerandaMobile.html" aria-current="page" class="min-h-[44px] px-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg flex items-center">Beranda</a>
+      <a href="../profil/Profil.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Profil</a>
+      <a href="../program-studi/ProgramStudi.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Program Studi</a>
+      <a href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Komoditas</a>
+      <a href="../berita/Berita.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Berita</a>
+      <a href="../pengumuman/Pengumuman.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Pengumuman</a>
+      <a href="../fasilitas/Fasilitas.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-lg flex items-center">Fasilitas</a>
+    </nav>
+  </header>
+
+  <main class="flex flex-col text-left">
+
+    <!-- 1. HERO -->
+    <section aria-label="Pengenalan kampus" class="bg-surface-card border-b border-outline">
+      <img
+        src="../../images/hero_kebun_percobaan.jpg"
+        alt="Mahasiswa dan dosen mengamati petak tanaman padi di kebun percobaan Institut Pertanian Meratus"
+        class="w-full aspect-[4/3] object-cover"
+      >
+      <div class="px-4 py-6 flex flex-col gap-4">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface">Belajar pertanian langsung dari kebunnya</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+          Institut Pertanian Meratus memadukan pendidikan tinggi, penelitian lapangan, dan pendampingan petani di lahan percobaan Kalimantan Selatan.
+        </p>
+        <div class="flex flex-col gap-3 pt-1">
+          <a
+            href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html"
+            class="min-h-[44px] w-full px-4 py-2.5 rounded-DEFAULT bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg inline-flex items-center justify-center transition-colors duration-state-change"
+          >
+            Lihat komoditas kebun
+          </a>
+          <a
+            href="../program-studi/ProgramStudi.html"
+            class="min-h-[44px] w-full px-4 py-2.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-lg inline-flex items-center justify-center transition-colors duration-state-change"
+          >
+            Lihat program studi
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. KOMODITAS KEBUN PERCOBAAN (1 KOLOM) -->
+    <section aria-label="Komoditas kebun percobaan" class="px-4 py-8 flex flex-col gap-5">
+      <div class="flex flex-col gap-1">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Komoditas kebun percobaan</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Catatan tanam terkini dari petak-petak percobaan lapangan.</p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4">
+        <!-- Kartu 1 -->
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_padi_ciherang.jpg" alt="Padi Ciherang di petak A-03" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">A-03</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">
+                <a href="../detail-komoditas-mobile/DetailKomoditasMobile.html" class="hover:text-primary">Padi Ciherang</a>
+              </h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Oryza sativa</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Tanaman pangan</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                <span>Siap panen</span>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 2 -->
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_cabai_rawit.jpg" alt="Cabai Rawit di petak B-01" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">B-01</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Cabai Rawit</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Capsicum frutescens</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Hortikultura</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                <span>Masa tumbuh</span>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 3 -->
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_karet.jpg" alt="Karet di petak D-02" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">D-02</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Karet</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Hevea brasiliensis</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Perkebunan</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                <span>Masa tumbuh</span>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 4 -->
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_jahe_merah.jpg" alt="Jahe Merah di petak C-04" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">C-04</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Jahe Merah</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Zingiber officinale</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Tanaman obat</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+                <span>Pembibitan</span>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a
+        href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html"
+        class="min-h-[44px] w-full px-4 py-2.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-primary font-label text-label-lg inline-flex items-center justify-center gap-2"
+      >
+        <span>Lihat semua komoditas</span>
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+
+    <!-- 3. SAMBUTAN REKTOR -->
+    <section aria-label="Sambutan rektor" class="bg-surface-card border-y border-outline px-4 py-8 flex flex-col gap-5">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Sambutan Rektor</h2>
+      <img
+        src="../../images/rektor_portrait.jpg"
+        alt="Prof. Dr. Ir. H. Ahmad Fauzi, M.P., Rektor Institut Pertanian Meratus"
+        class="w-full aspect-[4/3] object-cover rounded-DEFAULT border border-outline"
+      >
+      <blockquote data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+        "Ilmu pertanian tidak cukup berhenti di ruang kuliah. Setiap mahasiswa di Meratus kami biasakan turun ke petak percobaan, membaca kondisi tanah, dan belajar bersama petani."
+      </blockquote>
+      <div class="flex flex-col">
+        <span class="font-title text-title-md text-on-surface">Prof. Dr. Ir. H. Ahmad Fauzi, M.P.</span>
+        <span class="font-label text-label-md text-cokelat-tanah">Rektor Institut Pertanian Meratus</span>
+      </div>
+      <a
+        href="../profil/Profil.html"
+        class="min-h-[44px] inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:text-primary-hover"
+      >
+        <span>Baca sambutan lengkap</span>
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+
+    <!-- 4. BERITA & PENGUMUMAN -->
+    <section aria-label="Berita dan pengumuman" class="px-4 py-8 flex flex-col gap-8">
+      <!-- Berita -->
+      <div class="flex flex-col gap-4">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Berita terbaru</h2>
+        <div class="flex flex-col gap-4">
+          <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+            <img src="../../images/berita_panen_padi.jpg" alt="Panen raya padi varietas Ciherang" class="w-full aspect-[16/9] object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <time class="font-label text-label-md text-cokelat-tanah">18 Desember 2026</time>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Panen Raya Padi Ciherang Blok A-03 Capai 6,4 Ton per Hektare</h3>
+            </div>
+          </article>
+
+          <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+            <img src="../../images/berita_pelatihan_petani.jpg" alt="Pelatihan pengendalian hama terpadu" class="w-full aspect-[16/9] object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <time class="font-label text-label-md text-cokelat-tanah">12 Desember 2026</time>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Pelatihan Pengendalian Hama Terpadu bagi Kelompok Tani Martapura</h3>
+            </div>
+          </article>
+
+          <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+            <img src="../../images/berita_uji_tanah.jpg" alt="Uji kesuburan tanah gambut" class="w-full aspect-[16/9] object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <time class="font-label text-label-md text-cokelat-tanah">5 Desember 2026</time>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Tim Ilmu Tanah Rampungkan Pemetaan pH Lahan Rawa Lebak</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Pengumuman -->
+      <div class="flex flex-col gap-4">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Pengumuman</h2>
+        <div class="bg-surface-card border border-outline rounded-DEFAULT divide-y divide-outline-subtle">
+          <article class="p-4 flex flex-col gap-1">
+            <time class="font-label text-label-md text-cokelat-tanah">20 Des 2026</time>
+            <h3 class="font-title text-title-md text-on-surface">Jadwal Pendaftaran Mahasiswa Baru Jalur Prestasi 2027</h3>
+          </article>
+          <article class="p-4 flex flex-col gap-1">
+            <time class="font-label text-label-md text-cokelat-tanah">14 Des 2026</time>
+            <h3 class="font-title text-title-md text-on-surface">Kunjungan Terbuka Kebun Percobaan untuk Petani Binaan</h3>
+          </article>
+          <article class="p-4 flex flex-col gap-1">
+            <time class="font-label text-label-md text-cokelat-tanah">9 Des 2026</time>
+            <h3 class="font-title text-title-md text-on-surface">Pembukaan Magang Lapangan Semester Genap 2026/2027</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROGRAM STUDI -->
+    <section aria-label="Program studi" class="bg-surface-card border-y border-outline px-4 py-8 flex flex-col gap-4">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Program studi</h2>
+      <div class="grid grid-cols-1 gap-3">
+        <article class="p-4 rounded-DEFAULT border border-outline bg-surface flex flex-col gap-1">
+          <span class="font-label text-label-md text-cokelat-tanah">S1 · Akreditasi Unggul</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Agroteknologi</h3>
+        </article>
+        <article class="p-4 rounded-DEFAULT border border-outline bg-surface flex flex-col gap-1">
+          <span class="font-label text-label-md text-cokelat-tanah">S1 · Akreditasi Baik Sekali</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Ilmu Tanah</h3>
+        </article>
+        <article class="p-4 rounded-DEFAULT border border-outline bg-surface flex flex-col gap-1">
+          <span class="font-label text-label-md text-cokelat-tanah">D3 · Akreditasi Baik Sekali</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Tanaman Perkebunan</h3>
+        </article>
+        <article class="p-4 rounded-DEFAULT border border-outline bg-surface flex flex-col gap-1">
+          <span class="font-label text-label-md text-cokelat-tanah">S1 · Akreditasi Baik</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Penyuluhan Pertanian</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. FASILITAS -->
+    <section aria-label="Fasilitas" class="px-4 py-8 flex flex-col gap-4">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Fasilitas lapangan</h2>
+      <div class="grid grid-cols-1 gap-4">
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+          <img src="../../images/fasilitas_kebun_percobaan.jpg" alt="Kebun Percobaan Terpadu" class="w-full aspect-[4/3] object-cover">
+          <h3 data-design-text-token="headline-sm" class="p-4 font-headline text-headline-sm text-on-surface">Kebun Percobaan Terpadu</h3>
+        </article>
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+          <img src="../../images/fasilitas_rumah_kaca.jpg" alt="Rumah Kaca Pembibitan" class="w-full aspect-[4/3] object-cover">
+          <h3 data-design-text-token="headline-sm" class="p-4 font-headline text-headline-sm text-on-surface">Rumah Kaca Pembibitan</h3>
+        </article>
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+          <img src="../../images/fasilitas_lab_tanah.jpg" alt="Laboratorium Ilmu Tanah" class="w-full aspect-[4/3] object-cover">
+          <h3 data-design-text-token="headline-sm" class="p-4 font-headline text-headline-sm text-on-surface">Laboratorium Ilmu Tanah</h3>
+        </article>
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden">
+          <img src="../../images/fasilitas_perpustakaan_tani.jpg" alt="Perpustakaan Pertanian" class="w-full aspect-[4/3] object-cover">
+          <h3 data-design-text-token="headline-sm" class="p-4 font-headline text-headline-sm text-on-surface">Perpustakaan Pertanian</h3>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER HIJAU TUA -->
+  <footer class="bg-primary text-on-primary px-4 py-8 text-left">
+    <div class="flex flex-col gap-6">
+      <div class="flex flex-col gap-2">
+        <span class="font-headline text-headline-sm">Institut Pertanian Meratus</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/90">
+          Jl. Ahmad Yani Km. 36, Banjarbaru, Kalimantan Selatan 70714
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/90">info@ipmeratus.ac.id · (0511) 477-2180</p>
+      </div>
+
+      <nav aria-label="Menu footer" class="grid grid-cols-2 gap-2 pt-4 border-t border-on-primary/20">
+        <a href="BerandaMobile.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Beranda</a>
+        <a href="../profil/Profil.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Profil</a>
+        <a href="../program-studi/ProgramStudi.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Program Studi</a>
+        <a href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Komoditas</a>
+        <a href="../berita/Berita.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Berita</a>
+        <a href="../pengumuman/Pengumuman.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Pengumuman</a>
+        <a href="../fasilitas/Fasilitas.html" class="min-h-[44px] flex items-center font-label text-label-md text-on-primary hover:underline">Fasilitas</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      var nav = document.getElementById('mobile-nav');
+      var btn = document.getElementById('menu-toggle');
+      var icon = document.getElementById('menu-icon');
+      var isHidden = nav.hidden;
+      nav.hidden = !isHidden;
+      btn.setAttribute('aria-expanded', String(isHidden));
+      icon.textContent = isHidden ? 'close' : 'menu';
+    }
+  </script>
+</body>
+</html>

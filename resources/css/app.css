@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: var(--font-source-sans-3), ui-sans-serif, system-ui, sans-serif;
+    --font-heading: var(--font-bitter), Georgia, serif;
+
+    --color-daun: #1f4d2b;
+    --color-daun-tua: #163a20;
+    --color-padi: #e3b23c;
+    --color-tanah: #6b4226;
+    --color-latar: #f7f8f2;
+    --color-teks: #1c2a1e;
+    --color-garis: #d8ddcf;
+}
+
+@layer base {
+    body {
+        @apply bg-latar font-sans text-base text-teks antialiased;
+    }
+
+    h1,
+    h2,
+    h3 {
+        @apply font-heading font-bold;
+    }
+
+    :focus-visible {
+        @apply outline-2 outline-offset-2 outline-daun;
+    }
+
+    footer :focus-visible {
+        @apply outline-padi;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer components {
+    .wadah {
+        @apply mx-auto w-full max-w-6xl px-4 md:px-6;
+    }
+
+    .kartu {
+        @apply rounded-md border border-garis bg-white;
+    }
+
+    .tombol {
+        @apply inline-flex min-h-11 items-center justify-center rounded border border-daun px-5 py-2 font-semibold transition-colors;
+    }
+
+    .tombol-utama {
+        @apply bg-daun text-white hover:bg-daun-tua;
+    }
+
+    .tombol-garis {
+        @apply bg-white text-daun hover:bg-latar;
+    }
+
+    .tautan {
+        @apply font-semibold text-daun underline-offset-4 hover:underline;
+    }
+
+    .isian {
+        @apply min-h-11 w-full rounded border border-garis bg-white px-3 py-2 text-base;
+    }
+}

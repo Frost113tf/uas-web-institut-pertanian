@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <header class="bg-surface-card border-b border-outline">
+      <div class="max-w-[1240px] mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-3 text-left shrink-0">
+          <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">agriculture</span>
+          </span>
+          <span class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary leading-tight">Institut Pertanian Meratus</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah">Kalimantan Selatan</span>
+          </span>
+        </a>
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-6">
+          <a href="../beranda/Beranda.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Beranda</a>
+          <a href="#profil" data-design-text-token="label-lg" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Profil</a>
+          <a href="../program-studi/ProgramStudi.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Program Studi</a>
+          <a href="../katalog-komoditas/KatalogKomoditas.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Komoditas</a>
+          <a href="../berita/Berita.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Berita</a>
+          <a href="../pengumuman/Pengumuman.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Pengumuman</a>
+          <a href="../fasilitas/Fasilitas.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Fasilitas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="profil" class="flex-1 py-10 lg:py-12">
+      <div class="max-w-[1240px] mx-auto px-6 lg:px-8 flex flex-col gap-10">
+
+        <section class="flex flex-col gap-2 text-left border-b border-outline pb-6">
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-left">Profil Institut</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-left max-w-prose">
+            Mengenal sejarah singkat, sambutan pimpinan, serta arah pengembangan pendidikan dan riset pertanian tropis di kaki Pegunungan Meratus.
+          </p>
+        </section>
+
+        <!-- SAMBUTAN REKTOR LENGKAP DENGAN FOTO -->
+        <section class="bg-surface-card border border-outline rounded-DEFAULT p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <div class="rounded-DEFAULT border border-outline-subtle overflow-hidden bg-surface-muted">
+              <img src="../../images/rektor_portrait.jpg" alt="Prof. Dr. Ir. H. Ahmad Fauzi, M.P., Rektor Institut Pertanian Meratus" class="w-full aspect-[4/3] object-cover block" />
+            </div>
+            <div class="text-left">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Prof. Dr. Ir. H. Ahmad Fauzi, M.P.</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-cokelat-tanah">Rektor Institut Pertanian Meratus</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-4 text-left max-w-prose">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Sambutan Rektor</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Merawat Lahan, Membangun Ilmu dari Lapangan</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Selamat datang di portal resmi Institut Pertanian Meratus. Sejak berdiri di Banjarbaru, Kalimantan Selatan, kami meyakini bahwa pendidikan pertanian yang kuat harus berpijak langsung pada kenyataan tanah, iklim, dan kebutuhan petani di lapangan.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Kebun percobaan kampus kami dirancang sebagai ruang belajar terbuka. Di setiap petak tanaman, mahasiswa tidak sekadar mencatat teori agronomi, melainkan ikut mengolah tanah, mengamati hama dan penyakit, menguji varietas unggul lokal, serta berdiskusi langsung dengan kelompok tani mitra.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Melalui portal ini, calon mahasiswa, mahasiswa aktif, petani, dan masyarakat umum dapat memantau perkembangan komoditas kebun percobaan, mengakses layanan uji tanah, dan mengikuti agenda akademik kampus secara terbuka.
+            </p>
+          </div>
+        </section>
+
+        <!-- VISI DAN MISI -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <article class="lg:col-span-5 bg-surface-card border border-outline rounded-DEFAULT p-6 lg:p-8 flex flex-col gap-3 text-left">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Arah Pengembangan</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Visi</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              Menjadi pusat pendidikan tinggi dan riset terapan pertanian tropis lahan basah serta lahan kering yang membumi, mandiri, dan bermanfaat nyata bagi petani di Kalimantan Selatan pada tahun 2035.
+            </p>
+          </article>
+
+          <article class="lg:col-span-7 bg-surface-card border border-outline rounded-DEFAULT p-6 lg:p-8 flex flex-col gap-4 text-left">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-cokelat-tanah">Langkah Strategis</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Misi</h2>
+            <ol class="flex flex-col gap-3 list-decimal pl-5 text-left">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Menyelenggarakan pendidikan vokasi dan sarjana pertanian yang memadukan penguasaan ilmu di kelas dengan praktik budidaya terukur di kebun percobaan.
+              </li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Mengembangkan penelitian terapan pada komoditas pangan, hortikultura, perkebunan, dan tanaman obat yang adaptif terhadap kondisi tanah rawa lebak dan lahan kering Meratus.
+              </li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Membuka akses pendampingan budidaya, pemetaan kesuburan tanah, dan temu lapang secara berkala bagi kelompok tani serta penyuluh pertanian daerah.
+              </li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Membangun tata kelola kebun percobaan dan laboratorium yang transparan, tertib pencatatan, dan ramah lingkungan.
+              </li>
+            </ol>
+          </article>
+        </section>
+
+      </div>
+    </main>
+
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start text-left">
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">Institut Pertanian Meratus</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container max-w-prose">
+              Kampus dan Kebun Percobaan Pertanian Tropis Kalimantan Selatan. Terbuka bagi mahasiswa, peneliti, petani, dan masyarakat umum.
+            </p>
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-2">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-accent">Kontak &amp; Lokasi</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary">Jl. Ahmad Yani Km. 36, Banjarbaru, Kalimantan Selatan 70714</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary">Email: info@ipmeratus.ac.id</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary tabular-nums">Telepon: (0511) 477-2180</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-2">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-accent">Menu Portal</h3>
+            <ul class="grid grid-cols-2 gap-x-4 gap-y-1.5">
+              <li><a href="../beranda/Beranda.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Beranda</a></li>
+              <li><a href="#profil" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Profil</a></li>
+              <li><a href="../program-studi/ProgramStudi.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Program Studi</a></li>
+              <li><a href="../katalog-komoditas/KatalogKomoditas.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Komoditas</a></li>
+              <li><a href="../berita/Berita.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Berita</a></li>
+              <li><a href="../pengumuman/Pengumuman.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Pengumuman</a></li>
+              <li><a href="../fasilitas/Fasilitas.html" data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary hover:text-accent transition-colors duration-state-change">Fasilitas</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 pt-6 border-t border-on-primary/20 flex flex-wrap items-center justify-between gap-4">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">© 2026 Institut Pertanian Meratus. Seluruh hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

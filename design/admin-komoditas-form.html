@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Komoditas (Pengelola Situs) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- MENU SAMPING -->
+    <aside class="w-60 shrink-0 bg-surface-card border-r border-outline min-h-screen flex flex-col">
+      <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight">IP Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah">Pengelola Situs</span>
+        </div>
+      </div>
+
+      <nav aria-label="Menu pengelola" class="p-3 flex flex-col gap-1 flex-1 text-left">
+        <a href="../admin-dasbor/AdminDasbor.html" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-md">Dasbor</span>
+        </a>
+        <a href="#berita" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">newspaper</span>
+          <span data-design-text-token="label-md">Berita</span>
+        </a>
+        <a href="#pengumuman" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">campaign</span>
+          <span data-design-text-token="label-md">Pengumuman</span>
+        </a>
+        <a href="../admin-komoditas/AdminKomoditas.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-md">Komoditas</span>
+        </a>
+        <a href="#program-studi" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">school</span>
+          <span data-design-text-token="label-md">Program studi</span>
+        </a>
+        <a href="#fasilitas" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">domain</span>
+          <span data-design-text-token="label-md">Fasilitas</span>
+        </a>
+        <a href="#pengaturan" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-md">Pengaturan</span>
+        </a>
+        <a href="#pengguna" class="flex items-center gap-2.5 px-3 py-2 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-cokelat-tanah" aria-hidden="true">group</span>
+          <span data-design-text-token="label-md">Pengguna</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- AREA KONTEN -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- BAGIAN ATAS -->
+      <header class="h-16 bg-surface-card border-b border-outline px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-left">
+          <a href="../admin-komoditas/AdminKomoditas.html" class="font-label text-label-md text-cokelat-tanah hover:text-primary transition-colors duration-state-change">Komoditas</a>
+          <span class="text-cokelat-tanah">/</span>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Formulir Komoditas</h1>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5 text-left">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Rudi Hartono</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+          </div>
+          <a
+            href="../admin-login/AdminLogin.html"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Keluar</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- ISI HALAMAN -->
+      <main class="flex-1 p-6 text-left">
+        <form action="../admin-komoditas/AdminKomoditas.html" class="max-w-5xl bg-surface-card border border-outline rounded-DEFAULT p-6 flex flex-col gap-6">
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5">
+
+            <!-- Nama -->
+            <div class="flex flex-col gap-1.5">
+              <label for="nama" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama</label>
+              <input
+                id="nama"
+                name="nama"
+                type="text"
+                value="Padi Ciherang"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Nama latin -->
+            <div class="flex flex-col gap-1.5">
+              <label for="nama-latin" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama latin</label>
+              <input
+                id="nama-latin"
+                name="nama_latin"
+                type="text"
+                value="Oryza sativa"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md italic text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Varietas -->
+            <div class="flex flex-col gap-1.5">
+              <label for="varietas" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Varietas</label>
+              <input
+                id="varietas"
+                name="varietas"
+                type="text"
+                value="Ciherang"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Kategori -->
+            <div class="flex flex-col gap-1.5">
+              <label for="kategori" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kategori</label>
+              <select
+                id="kategori"
+                name="kategori"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+                <option value="tanaman-pangan" selected>Tanaman pangan</option>
+                <option value="hortikultura">Hortikultura</option>
+                <option value="perkebunan">Perkebunan</option>
+                <option value="tanaman-obat">Tanaman obat</option>
+              </select>
+            </div>
+
+            <!-- Blok kebun -->
+            <div class="flex flex-col gap-1.5">
+              <label for="blok-kebun" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Blok kebun</label>
+              <input
+                id="blok-kebun"
+                name="blok_kebun"
+                type="text"
+                value="A-03"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Luas tanam (m²) dengan contoh pesan kesalahan -->
+            <div class="flex flex-col gap-1.5">
+              <label for="luas-tanam" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Luas tanam (m²)</label>
+              <input
+                id="luas-tanam"
+                name="luas_tanam"
+                type="number"
+                value="-5"
+                aria-invalid="true"
+                aria-describedby="luas-tanam-error"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-error text-body-md text-on-surface focus:border-error focus:ring-1 focus:ring-error"
+              >
+              <p id="luas-tanam-error" data-design-text-token="body-sm" class="font-body text-body-sm text-error">Luas tanam minimal 0.</p>
+            </div>
+
+            <!-- Musim tanam -->
+            <div class="flex flex-col gap-1.5">
+              <label for="musim-tanam" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Musim tanam</label>
+              <input
+                id="musim-tanam"
+                name="musim_tanam"
+                type="text"
+                value="Musim Hujan 2026/2027"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Tanggal tanam -->
+            <div class="flex flex-col gap-1.5">
+              <label for="tanggal-tanam" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Tanggal tanam</label>
+              <input
+                id="tanggal-tanam"
+                name="tanggal_tanam"
+                type="date"
+                value="2026-09-14"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Perkiraan panen -->
+            <div class="flex flex-col gap-1.5">
+              <label for="perkiraan-panen" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Perkiraan panen</label>
+              <input
+                id="perkiraan-panen"
+                name="perkiraan_panen"
+                type="date"
+                value="2026-12-28"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+            </div>
+
+            <!-- Status tanam -->
+            <div class="flex flex-col gap-1.5">
+              <label for="status-tanam" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Status tanam</label>
+              <select
+                id="status-tanam"
+                name="status_tanam"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+                <option value="pembibitan">Pembibitan</option>
+                <option value="masa-tumbuh">Masa tumbuh</option>
+                <option value="siap-panen" selected>Siap panen</option>
+                <option value="selesai-panen">Selesai panen</option>
+              </select>
+            </div>
+
+            <!-- Prodi pengelola -->
+            <div class="flex flex-col gap-1.5 md:col-span-2">
+              <label for="prodi-pengelola" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Prodi pengelola</label>
+              <select
+                id="prodi-pengelola"
+                name="prodi_pengelola"
+                class="w-full md:w-1/2 px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+                <option value="agroteknologi" selected>Agroteknologi</option>
+                <option value="ilmu-tanah">Ilmu Tanah</option>
+                <option value="tanaman-perkebunan">Tanaman Perkebunan</option>
+                <option value="penyuluhan-pertanian">Penyuluhan Pertanian</option>
+              </select>
+            </div>
+
+            <!-- Deskripsi -->
+            <div class="flex flex-col gap-1.5 md:col-span-2">
+              <label for="deskripsi" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Deskripsi</label>
+              <textarea
+                id="deskripsi"
+                name="deskripsi"
+                rows="4"
+                class="w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+              >Padi Ciherang ditanam pada petak sawah irigasi Blok A-03 sebagai bagian dari uji adaptasi varietas unggul di lahan dataran rendah Kalimantan Selatan. Tanaman menunjukkan pertumbuhan seragam dengan tingkat ketahanan baik terhadap hama wereng cokelat.</textarea>
+            </div>
+
+            <!-- Foto dengan pratinjau -->
+            <div class="flex flex-col gap-2 md:col-span-2">
+              <label for="foto" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Foto komoditas</label>
+              <div class="flex flex-wrap items-start gap-4 p-4 rounded-DEFAULT bg-surface border border-outline-subtle">
+                <img
+                  src="../../images/komoditas_padi_ciherang.jpg"
+                  alt="Pratinjau foto Padi Ciherang"
+                  class="w-44 h-28 object-cover rounded-DEFAULT border border-outline shrink-0"
+                >
+                <div class="flex flex-col gap-2">
+                  <input
+                    id="foto"
+                    name="foto"
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    class="block text-body-sm text-on-surface file:mr-3 file:py-1.5 file:px-3 file:rounded-DEFAULT file:border file:border-outline file:bg-surface-card file:font-label file:text-label-md file:text-on-surface hover:file:border-primary"
+                  >
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-cokelat-tanah">Format JPG, PNG, atau WebP. Ukuran maksimal 2 MB.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pilihan Terbitkan -->
+            <div class="md:col-span-2 pt-1">
+              <label class="inline-flex items-start gap-2.5 cursor-pointer">
+                <input
+                  type="checkbox"
+                  name="terbitkan"
+                  checked
+                  class="mt-0.5 rounded-sm border-outline text-primary focus:ring-primary"
+                >
+                <span class="flex flex-col">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Terbitkan</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-cokelat-tanah">Jika dicentang, komoditas langsung tampil pada katalog publik kebun percobaan.</span>
+                </span>
+              </label>
+            </div>
+
+          </div>
+
+          <!-- TOMBOL SIMPAN & BATAL -->
+          <div class="flex items-center justify-end gap-3 pt-4 border-t border-outline-subtle">
+            <a
+              href="../admin-komoditas/AdminKomoditas.html"
+              class="px-4 py-2 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md transition-colors duration-state-change"
+            >
+              Batal
+            </a>
+            <button
+              type="submit"
+              class="px-5 py-2 rounded-DEFAULT bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md transition-colors duration-state-change"
+            >
+              Simpan
+            </button>
+          </div>
+
+        </form>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

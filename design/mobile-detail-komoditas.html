@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Komoditas: Padi Ciherang (Mobile 360px) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- HEADER MOBILE -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="px-4 h-16 flex items-center justify-between gap-2">
+      <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left min-w-0">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight truncate">Institut Pertanian Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah truncate">Kalimantan Selatan</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        aria-label="Buka menu navigasi"
+        onclick="var nav=document.getElementById('mobile-nav'); nav.hidden=!nav.hidden;"
+        class="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-DEFAULT border border-outline bg-surface-card text-on-surface hover:border-primary shrink-0"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" aria-label="Menu utama" hidden class="border-t border-outline bg-surface-card px-4 py-3 flex flex-col gap-1 text-left">
+      <a href="../beranda-mobile/BerandaMobile.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Beranda</a>
+      <a href="../profil/Profil.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Profil</a>
+      <a href="../program-studi/ProgramStudi.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Program Studi</a>
+      <a href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html" aria-current="page" class="min-h-[44px] px-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg flex items-center">Komoditas</a>
+      <a href="../berita/Berita.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Berita</a>
+      <a href="../pengumuman/Pengumuman.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Pengumuman</a>
+      <a href="../fasilitas/Fasilitas.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-lg flex items-center">Fasilitas</a>
+    </nav>
+  </header>
+
+  <main class="px-4 py-6 flex flex-col gap-6 text-left">
+
+    <!-- REMAH ROTI -->
+    <nav aria-label="Remah roti" class="font-label text-label-md text-cokelat-tanah flex flex-wrap items-center gap-1.5">
+      <a href="../beranda-mobile/BerandaMobile.html" class="hover:text-primary">Beranda</a>
+      <span aria-hidden="true">/</span>
+      <a href="../katalog-komoditas-mobile/KatalogKomoditasMobile.html" class="hover:text-primary">Komoditas</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-on-surface">Padi Ciherang</span>
+    </nav>
+
+    <!-- FOTO KOMODITAS -->
+    <div class="relative rounded-DEFAULT overflow-hidden border border-outline bg-surface-card">
+      <img src="../../images/komoditas_padi_ciherang.jpg" alt="Padi Ciherang di petak A-03" class="w-full aspect-[4/3] object-cover">
+      <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">A-03</span>
+    </div>
+
+    <!-- JUDUL & STATUS -->
+    <section class="flex flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Padi Ciherang</h1>
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+          <span>Siap panen</span>
+        </span>
+      </div>
+      <p class="font-body text-body-lg italic text-cokelat-tanah">Oryza sativa</p>
+    </section>
+
+    <!-- DATA PETAK TANAM -->
+    <section aria-label="Data komoditas" class="bg-surface-card border border-outline rounded-DEFAULT divide-y divide-outline-subtle">
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Varietas</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">Ciherang</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Kategori</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">Tanaman pangan</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Blok kebun</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">A-03</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Luas tanam</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">1.200 m²</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Musim tanam</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">Hujan 2026/2027</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Tanggal tanam</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">14 Sep 2026</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Perkiraan panen</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-right">28 Des 2026</span>
+      </div>
+      <div class="px-4 py-3 flex justify-between gap-3">
+        <span class="font-label text-label-md text-cokelat-tanah">Prodi pengelola</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-primary text-right">Agroteknologi</span>
+      </div>
+    </section>
+
+    <!-- DESKRIPSI -->
+    <section aria-label="Deskripsi komoditas" class="flex flex-col gap-3">
+      <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Catatan lapangan</h2>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+        Padi Ciherang pada Blok A-03 ditanam menggunakan sistem tanam jajar legowo 2:1 di lahan sawah irigasi teknis kebun percobaan. Pengamatan rutin dilakukan oleh mahasiswa semester lima Program Studi Agroteknologi bersama teknisi kebun.
+      </p>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+        Pada minggu ke-14 setelah tanam, bulir gabah telah menguning merata di atas 85 persen dengan kadar air panen berkisar 22–24 persen sehingga siap dipanen dan dijadikan bahan praktik pascapanen.
+      </p>
+    </section>
+
+    <!-- KOMODITAS LAIN DI KATEGORI INI (1 KOLOM) -->
+    <section aria-label="Komoditas lain di kategori ini" class="flex flex-col gap-4 pt-4 border-t border-outline">
+      <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Komoditas lain di kategori ini</h2>
+
+      <div class="grid grid-cols-1 gap-4">
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_jagung_manis.jpg" alt="Jagung Manis" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">A-07</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Jagung Manis</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Zea mays saccharata</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Tanaman pangan</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+                <span>Siap panen</span>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_kedelai_hitam.jpg" alt="Kedelai Hitam" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">A-11</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Kedelai Hitam</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Glycine max</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Tanaman pangan</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">inventory_2</span>
+                <span>Selesai panen</span>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-card border border-outline rounded-DEFAULT overflow-hidden flex flex-col">
+          <div class="relative">
+            <img src="../../images/komoditas_ubi_jalar.jpg" alt="Ubi Jalar" class="w-full aspect-[4/3] object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-accent text-on-accent font-label text-label-md">A-14</span>
+          </div>
+          <div class="p-4 flex flex-col gap-2">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Ubi Jalar</h3>
+              <p class="font-body text-body-md italic text-cokelat-tanah">Ipomoea batatas</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-outline-subtle">
+              <span class="font-label text-label-md text-cokelat-tanah">Tanaman pangan</span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+                <span>Masa tumbuh</span>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER HIJAU TUA -->
+  <footer class="bg-primary text-on-primary px-4 py-8 text-left mt-4">
+    <div class="flex flex-col gap-4">
+      <span class="font-headline text-headline-sm">Institut Pertanian Meratus</span>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/90">
+        Jl. Ahmad Yani Km. 36, Banjarbaru, Kalimantan Selatan 70714
+      </p>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/90">info@ipmeratus.ac.id · (0511) 477-2180</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Pengelola Situs — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen flex items-center justify-center p-6">
+    <div class="w-full max-w-[420px] bg-surface-card border border-outline rounded-DEFAULT p-7 flex flex-col gap-5 text-left">
+
+      <header class="flex items-center gap-3 pb-4 border-b border-outline-subtle">
+        <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary leading-tight">Institut Pertanian Meratus</h1>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah">Masuk Pengelola Situs</p>
+        </div>
+      </header>
+
+      <!-- CONTOH PESAN SALAH -->
+      <div role="alert" class="flex items-start gap-2.5 p-3 rounded-DEFAULT border border-error bg-surface text-error">
+        <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true">error</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-error">Email atau password tidak sesuai</p>
+      </div>
+
+      <form action="../admin-dasbor/AdminDasbor.html" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label for="email" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</label>
+          <input
+            id="email"
+            type="email"
+            value="pengelola@ipmeratus.ac.id"
+            required
+            class="w-full px-3 py-2 rounded-DEFAULT bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary"
+          />
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="password" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</label>
+          <input
+            id="password"
+            type="password"
+            value="••••••••••"
+            required
+            class="w-full px-3 py-2 rounded-DEFAULT bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary"
+          />
+        </div>
+
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="submit"
+          class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change font-label mt-1"
+        >
+          <span data-design-text-token="label-lg" class="text-label-lg">Masuk</span>
+        </button>
+      </form>
+
+    </div>
+  </main>
+</body>
+</html>

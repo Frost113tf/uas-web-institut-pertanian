@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Komoditas Pengelola (Mobile 360px) — Institut Pertanian Meratus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- HEADER ADMIN MOBILE -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-30">
+    <div class="px-4 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-DEFAULT bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">agriculture</span>
+        </span>
+        <div class="flex flex-col text-left min-w-0">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary leading-tight truncate">IP Meratus</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cokelat-tanah truncate">Pengelola Situs</span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        aria-label="Buka menu pengelola"
+        onclick="var nav=document.getElementById('admin-mobile-nav'); nav.hidden=!nav.hidden;"
+        class="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-DEFAULT border border-outline bg-surface-card text-on-surface hover:border-primary shrink-0"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- MENU PENGELOLA MOBILE -->
+    <nav id="admin-mobile-nav" aria-label="Menu pengelola" hidden class="border-t border-outline bg-surface-card px-4 py-3 flex flex-col gap-1 text-left">
+      <div class="px-3 py-2 mb-1 border-b border-outline-subtle flex items-center justify-between">
+        <span class="font-label text-label-md text-on-surface">Rudi Hartono</span>
+        <span class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+      </div>
+      <a href="../admin-dasbor/AdminDasbor.html" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Dasbor</a>
+      <a href="#berita" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Berita</a>
+      <a href="#pengumuman" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Pengumuman</a>
+      <a href="AdminKomoditasMobile.html" aria-current="page" class="min-h-[44px] px-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-md flex items-center">Komoditas</a>
+      <a href="#program-studi" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Program studi</a>
+      <a href="#fasilitas" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Fasilitas</a>
+      <a href="#pengaturan" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Pengaturan</a>
+      <a href="#pengguna" class="min-h-[44px] px-3 rounded-DEFAULT text-on-surface font-label text-label-md flex items-center">Pengguna</a>
+      <a href="../admin-login-mobile/AdminLoginMobile.html" class="min-h-[44px] px-3 mt-2 rounded-DEFAULT border border-outline text-on-surface font-label text-label-md flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">logout</span>
+        <span>Keluar</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="px-4 py-5 flex flex-col gap-4 text-left">
+
+    <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Daftar Komoditas</h1>
+
+    <!-- PESAN BERHASIL -->
+    <div id="status-banner" role="status" class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-DEFAULT bg-primary-container border border-primary/30 text-on-primary-container">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary-container">Komoditas disimpan</span>
+      </div>
+      <button
+        type="button"
+        onclick="document.getElementById('status-banner').hidden = true"
+        aria-label="Tutup pesan"
+        class="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-sm text-on-primary-container"
+      >
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <!-- PENCARIAN & TOMBOL TAMBAH -->
+    <div class="flex flex-col gap-3">
+      <input
+        type="search"
+        aria-label="Cari komoditas"
+        placeholder="Cari nama komoditas atau kode blok..."
+        class="min-h-[44px] w-full px-3 py-2 rounded-DEFAULT bg-surface-card border border-outline text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary"
+      >
+      <a
+        href="../admin-komoditas-form/AdminKomoditasForm.html"
+        class="min-h-[44px] w-full px-4 py-2 rounded-DEFAULT bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg inline-flex items-center justify-center gap-2"
+      >
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+        <span>Tambah komoditas</span>
+      </a>
+    </div>
+
+    <!-- DAFTAR KARTU KOMODITAS ADMIN (PENGGANTI TABEL) -->
+    <section aria-label="Daftar komoditas" class="flex flex-col gap-3">
+
+      <!-- Kartu 1 -->
+      <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex flex-col gap-3">
+        <div class="flex items-start gap-3">
+          <img src="../../images/komoditas_padi_ciherang.jpg" alt="Padi Ciherang" class="w-16 h-16 object-cover rounded-sm border border-outline-subtle shrink-0">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-03</span>
+              <span class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface leading-snug">Padi Ciherang</h2>
+            <p class="font-body text-body-md text-cokelat-tanah">Tanaman pangan</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-subtle">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+            <span>Siap panen</span>
+          </span>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="min-h-[44px] rounded-DEFAULT border border-outline bg-surface-card text-primary font-label text-label-md inline-flex items-center justify-center">Ubah</a>
+          <button type="button" class="min-h-[44px] rounded-DEFAULT border border-error/40 bg-surface-card text-error font-label text-label-md inline-flex items-center justify-center">Hapus</button>
+        </div>
+      </article>
+
+      <!-- Kartu 2 -->
+      <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex flex-col gap-3">
+        <div class="flex items-start gap-3">
+          <img src="../../images/komoditas_cabai_rawit.jpg" alt="Cabai Rawit" class="w-16 h-16 object-cover rounded-sm border border-outline-subtle shrink-0">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">B-01</span>
+              <span class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface leading-snug">Cabai Rawit</h2>
+            <p class="font-body text-body-md text-cokelat-tanah">Hortikultura</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-subtle">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-growing-bg text-status-growing-text font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">eco</span>
+            <span>Masa tumbuh</span>
+          </span>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="min-h-[44px] rounded-DEFAULT border border-outline bg-surface-card text-primary font-label text-label-md inline-flex items-center justify-center">Ubah</a>
+          <button type="button" class="min-h-[44px] rounded-DEFAULT border border-error/40 bg-surface-card text-error font-label text-label-md inline-flex items-center justify-center">Hapus</button>
+        </div>
+      </article>
+
+      <!-- Kartu 3 -->
+      <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex flex-col gap-3">
+        <div class="flex items-start gap-3">
+          <img src="../../images/komoditas_jagung_manis.jpg" alt="Jagung Manis" class="w-16 h-16 object-cover rounded-sm border border-outline-subtle shrink-0">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">A-07</span>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-muted text-on-surface-muted font-label text-label-sm">Draf</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface leading-snug">Jagung Manis</h2>
+            <p class="font-body text-body-md text-cokelat-tanah">Tanaman pangan</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-subtle">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-ready-bg text-status-ready-text font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+            <span>Siap panen</span>
+          </span>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="min-h-[44px] rounded-DEFAULT border border-outline bg-surface-card text-primary font-label text-label-md inline-flex items-center justify-center">Ubah</a>
+          <button type="button" class="min-h-[44px] rounded-DEFAULT border border-error/40 bg-surface-card text-error font-label text-label-md inline-flex items-center justify-center">Hapus</button>
+        </div>
+      </article>
+
+      <!-- Kartu 4 -->
+      <article class="bg-surface-card border border-outline rounded-DEFAULT p-4 flex flex-col gap-3">
+        <div class="flex items-start gap-3">
+          <img src="../../images/komoditas_jahe_merah.jpg" alt="Jahe Merah" class="w-16 h-16 object-cover rounded-sm border border-outline-subtle shrink-0">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-sm bg-accent text-on-accent font-label text-label-sm">C-04</span>
+              <span class="px-2 py-0.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm">Terbit</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface leading-snug">Jahe Merah</h2>
+            <p class="font-body text-body-md text-cokelat-tanah">Tanaman obat</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-subtle">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-status-nursery-bg text-status-nursery-text font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">spa</span>
+            <span>Pembibitan</span>
+          </span>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="../admin-komoditas-form/AdminKomoditasForm.html" class="min-h-[44px] rounded-DEFAULT border border-outline bg-surface-card text-primary font-label text-label-md inline-flex items-center justify-center">Ubah</a>
+          <button type="button" class="min-h-[44px] rounded-DEFAULT border border-error/40 bg-surface-card text-error font-label text-label-md inline-flex items-center justify-center">Hapus</button>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- PAGINASI -->
+    <nav aria-label="Paginasi daftar komoditas" class="flex items-center justify-between gap-2 pt-2">
+      <span class="min-h-[44px] px-3.5 rounded-DEFAULT bg-surface-card border border-outline text-on-surface-muted font-label text-label-md inline-flex items-center">Sebelumnya</span>
+      <span class="font-label text-label-md text-cokelat-tanah">Hal. 1 / 4</span>
+      <a href="#hal-2" class="min-h-[44px] px-3.5 rounded-DEFAULT bg-surface-card border border-outline hover:border-primary text-on-surface font-label text-label-md inline-flex items-center">Berikutnya</a>
+    </nav>
+
+  </main>
+
+</body>
+</html>
