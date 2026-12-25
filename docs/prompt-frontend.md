@@ -1,6 +1,8 @@
 # Prompt frontend
 
-Prompt ini disusun dari `docs/PRD.md` bagian 3 dan 4.2 untuk membangun halaman publik P-01 sampai P-11. Dijalankan pada 25 Desember 2026 dengan Claude Code.
+Prompt ini disusun dari `docs/PRD.md` bagian 3 dan 4.2 untuk membangun halaman publik P-01 sampai P-11.
+
+Prompt disusun oleh Claude Code dari PRD, lalu dikerjakan oleh Claude Code dalam sesi yang sama pada 25 Desember 2026, atas permintaan pemilik proyek.
 
 Urutannya dari bagian yang dipakai semua halaman ke halaman satu per satu. Database, login, dan admin dikerjakan lewat `docs/prompt-backend.md`.
 

@@ -28,4 +28,4 @@ Catatan: folder `design/` berada di luar sandbox Antigravity, jadi penulisan ke 
 Pakai MCP Stitch. Ambil semua 25 foto JPG di folder images/ pada proyek ID 7754461421125634226 dan simpan dengan nama aslinya di subfolder images di dalam folder scratch milik percakapan ini. Jangan menjalankan perintah di luar sandbox, jangan menulis ke folder lain, jangan mengubah proyek di Stitch, dan jangan menampilkan atau menyimpan API key. Setelah selesai, sebutkan lokasi folder lengkap dan jumlah berkasnya. Jika MCP tidak bisa memberikan isi foto, berhenti dan jelaskan.
 ```
 
-Antigravity menyimpan 25 foto. Claude Code lalu mengecilkannya dan menaruhnya di `public/images/`. Bagian foto yang memuat nama kampus atau lembaga lain dipotong. Foto hero dan perpustakaan asli tidak dipakai karena alasan yang sama.
+Antigravity menyimpan 25 foto. Claude Code lalu mengecilkannya. Foto utama dan foto rektor ada di `public/images/`, sedangkan foto berita, fasilitas, dan komoditas ada di `database/data/images/` untuk diunggah oleh seeder. Bagian foto yang memuat nama kampus atau lembaga lain dipotong. Foto hero dan perpustakaan asli tidak dipakai karena alasan yang sama.

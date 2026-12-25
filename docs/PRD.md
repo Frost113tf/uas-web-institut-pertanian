@@ -152,8 +152,8 @@ Tujuh tabel utama termasuk `users`. Semua tabel memiliki `id`, `created_at`, dan
 
 ```mermaid
 erDiagram
-    users ||--o{ posts : menulis
-    users ||--o{ announcements : membuat
+    users |o--o{ posts : menulis
+    users |o--o{ announcements : membuat
     study_programs |o--o{ commodities : mengelola
     facilities
     settings
@@ -197,10 +197,12 @@ Data awal (seeder): 1 admin, 1 editor, 4 program studi, 4 fasilitas, 6 berita, 4
 
 ### Pemeriksaan manual
 
-- [ ] Semua halaman P-01 sampai P-11 terbuka dan berisi data.
-- [ ] CRUD semua modul admin berfungsi, termasuk unggah dan ganti foto.
-- [ ] Hak akses sesuai tabel bagian 6.
-- [ ] Tampilan rapi pada 360 px dan 1366 px.
+Yang dicentang sudah diperiksa di versi lokal pada 25 Desember 2026. Sisanya menunggu versi online.
+
+- [x] Semua halaman P-01 sampai P-11 terbuka dan berisi data.
+- [x] CRUD semua modul admin berfungsi, termasuk unggah dan ganti foto.
+- [x] Hak akses sesuai tabel bagian 6.
+- [x] Tampilan rapi pada 360 px dan 1366 px.
 - [ ] `migrate --seed` berhasil di MySQL dan PostgreSQL.
 - [ ] Gambar yang diunggah di versi online tersimpan di Supabase Storage.
 - [ ] Data API Supabase nonaktif.

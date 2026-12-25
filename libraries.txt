@@ -1,0 +1,33 @@
+PUSTAKA PORTAL INSTITUT PERTANIAN MERATUS
+Versi yang terpasang, dari composer.lock dan package-lock.json, 25 Desember 2026.
+
+BAHASA DAN DATABASE
+PHP                        8.3
+MySQL (lokal)              8.4.3
+PostgreSQL (online)        belum dipasang, dipakai lewat Supabase pada langkah 14
+
+COMPOSER: DIPAKAI APLIKASI
+laravel/framework          13.49.0    kerangka kerja utama, termasuk Blade dan Eloquent
+league/flysystem-aws-s3-v3 3.35.3     menyimpan foto ke Supabase Storage lewat protokol S3
+laravel/tinker             3.2.0      menjalankan kode Laravel dari terminal
+
+COMPOSER: PENGEMBANGAN DAN PENGUJIAN
+phpunit/phpunit            12.5.50    menjalankan pengujian
+laravel/pint               1.33.0     merapikan format kode PHP
+fakerphp/faker             1.24.1     data palsu untuk factory
+mockery/mockery            1.6.15     objek tiruan untuk pengujian (bawaan Laravel)
+nunomaduro/collision       8.10.0     tampilan kesalahan di terminal (bawaan Laravel)
+laravel/pail               1.3.0      membaca log di terminal (bawaan Laravel)
+laravel/pao                1.1.7      keluaran pengujian yang ringkas untuk agen AI (bawaan Laravel)
+
+NPM
+tailwindcss                4.3.5      gaya tampilan
+@tailwindcss/vite          4.3.5      menghubungkan Tailwind dengan Vite
+alpinejs                   3.17.6     menu mobile, dialog hapus, dan pratinjau foto
+vite                       8.4.6      menggabungkan CSS dan JavaScript
+laravel-vite-plugin        3.2.2      menghubungkan Vite dengan Laravel dan memuat huruf
+concurrently               10.1.0     menjalankan beberapa perintah sekaligus (bawaan Laravel)
+
+HURUF
+Bitter                     judul
+Source Sans 3              isi teks

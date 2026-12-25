@@ -1,58 +1,50 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Portal Institut Pertanian Meratus
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Portal kampus fiktif untuk UAS Praktik Web, project nomor 8 (Institut pertanian). Modul khususnya adalah **katalog komoditas kebun percobaan**.
 
-## About Laravel
+## Fitur
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- **Halaman publik:** beranda, profil, berita, pengumuman, program studi, fasilitas, dan katalog komoditas dengan pencarian serta filter kategori dan status tanam.
+- **Halaman admin:** kelola berita, pengumuman, komoditas, program studi, fasilitas, pengaturan situs, dan pengguna.
+- **Dua role:** `admin` membuka semua modul. `editor` hanya dasbor, berita, pengumuman, dan komoditas; modul lain menghasilkan 403.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Teknologi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Laravel 13, Blade, Tailwind CSS 4, Alpine.js, dan MySQL 8.4. Versi online memakai PostgreSQL di Supabase dan Vercel, dan belum dipasang. Daftar lengkap ada di [libraries.txt](libraries.txt).
 
-## Learning Laravel
+## Menjalankan di komputer lokal
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Dibutuhkan PHP 8.3, Composer, Node.js, dan MySQL.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+1. Pasang dependensi: `composer install`, lalu `npm install`.
+2. Salin `.env.example` menjadi `.env`, lalu jalankan `php artisan key:generate`.
+3. Buat database `institut_meratus`. Sesuaikan `DB_PORT` di `.env` dengan port MySQL di komputermu.
+4. Isi `SEED_ADMIN_PASSWORD` dan `SEED_EDITOR_PASSWORD` di `.env` untuk akun awal.
+5. Buat tabel dan data awal: `php artisan migrate --seed`.
+6. Hubungkan folder foto: `php artisan storage:link`.
+7. Bangun aset: `npm run build`.
+8. Jalankan `php artisan serve`, lalu buka http://localhost:8000. Halaman login ada di `/login`.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## Pengujian
 
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```
+php artisan test
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Ada 74 pengujian. T-01 sampai T-08 dari PRD ada di `tests/Feature/AccessTest.php` dan `tests/Feature/CommodityTest.php`.
 
-## Contributing
+## Dokumentasi dan bukti tugas
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Tugas | Bukti |
+|---|---|
+| 1. PRD | [docs/PRD.md](docs/PRD.md) |
+| 2. AGENTS.md dan prompt desain | [AGENTS.md](AGENTS.md), [docs/prompt-desain.md](docs/prompt-desain.md) |
+| 3 dan 4. Desain Google Stitch | [docs/screenshots/stitch](docs/screenshots/stitch), catatan revisi di [docs/prompt-desain.md](docs/prompt-desain.md) |
+| 5. API key Stitch | [status tersambung](docs/screenshots/setup/01-stitch-api-key-tersambung.png) |
+| 6. MCP dan ekspor desain | [docs/prompt-mcp-stitch.md](docs/prompt-mcp-stitch.md), [design](design), [daftar proyek](docs/screenshots/setup/03-mcp-stitch-daftar-proyek.png) |
+| 7. OpenCode dan Laravel | [versi OpenCode, Laravel, dan Git](docs/screenshots/setup/02-opencode-laravel-git.png) |
+| 8. Frontend | [docs/prompt-frontend.md](docs/prompt-frontend.md), [docs/screenshots/frontend](docs/screenshots/frontend) |
+| 9. Backend | [docs/prompt-backend.md](docs/prompt-backend.md), [docs/screenshots/backend](docs/screenshots/backend), [hasil pengujian](docs/screenshots/backend/19-hasil-pengujian.png) |
+| 10 sampai 12. Supabase dan Vercel | Belum dikerjakan |
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Dokumen pendukung: [diagram sistem](docs/diagram.md) dan [catatan kesalahan agen](docs/catatan-kesalahan-agen.md).
