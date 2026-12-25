@@ -197,17 +197,17 @@ Data awal (seeder): 1 admin, 1 editor, 4 program studi, 4 fasilitas, 6 berita, 4
 
 ### Pemeriksaan manual
 
-Yang dicentang sudah diperiksa di versi lokal pada 25 Desember 2026. Sisanya menunggu versi online.
+Semua butir sudah diperiksa pada 25 Desember 2026, di versi lokal dan versi online (https://uas-institut-pertanian.vercel.app). Tambah, ubah, dan hapus pengguna baru diperiksa di versi lokal.
 
 - [x] Semua halaman P-01 sampai P-11 terbuka dan berisi data.
 - [x] CRUD semua modul admin berfungsi, termasuk unggah dan ganti foto.
 - [x] Hak akses sesuai tabel bagian 6.
 - [x] Tampilan rapi pada 360 px dan 1366 px.
-- [ ] `migrate --seed` berhasil di MySQL dan PostgreSQL.
-- [ ] Gambar yang diunggah di versi online tersimpan di Supabase Storage.
-- [ ] Data API Supabase nonaktif.
-- [ ] URL Vercel dapat dibuka tanpa login, dan admin dapat login di sana.
-- [ ] Tidak ada `.env`, API key, atau password di riwayat GitHub.
+- [x] `migrate --seed` berhasil di MySQL dan PostgreSQL.
+- [x] Gambar yang diunggah di versi online tersimpan di Supabase Storage.
+- [x] Data API Supabase nonaktif.
+- [x] URL Vercel dapat dibuka tanpa login, dan admin dapat login di sana.
+- [x] Tidak ada `.env`, API key, atau password di riwayat GitHub.
 
 ## 10. Di luar cakupan
 

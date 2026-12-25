@@ -4,7 +4,7 @@ Gambar PNG untuk laporan ada di `docs/diagram/`.
 
 ## 1. Arsitektur
 
-Versi lokal sudah berjalan. Versi online memakai kode yang sama dengan isi `.env` yang berbeda, dan baru dipasang pada langkah 14 sampai 16.
+Versi lokal dan versi online memakai kode yang sama. Yang berbeda hanya isi `.env`: versi lokal memakai garis penuh, versi online memakai garis putus-putus.
 
 ```mermaid
 flowchart LR
@@ -19,7 +19,7 @@ flowchart LR
         D1[(MySQL 8.4)]
         F1[Folder storage/app/public]
     end
-    subgraph Online[Online: Vercel dan Supabase, belum dipasang]
+    subgraph Online[Online: Vercel dan Supabase]
         D2[(PostgreSQL)]
         F2[Supabase Storage]
     end

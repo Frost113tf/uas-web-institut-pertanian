@@ -4,7 +4,8 @@ Versi yang terpasang, dari composer.lock dan package-lock.json, 25 Desember 2026
 BAHASA DAN DATABASE
 PHP                        8.3
 MySQL (lokal)              8.4.3
-PostgreSQL (online)        belum dipasang, dipakai lewat Supabase pada langkah 14
+PostgreSQL (online)        17.12, di Supabase
+FrankenPHP (online)        1          server web dan PHP di kontainer Vercel
 
 COMPOSER: DIPAKAI APLIKASI
 laravel/framework          13.49.0    kerangka kerja utama, termasuk Blade dan Eloquent

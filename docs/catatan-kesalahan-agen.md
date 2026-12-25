@@ -29,9 +29,11 @@ Keadaan sebelum revisi ada di `docs/screenshots/stitch/sebelum-revisi/`.
 | 9 | Formulir tambah menampilkan "Kosongkan jika tidak ingin mengganti foto", padahal belum ada foto | Melihat tangkapan layar formulir | Kalimat itu hanya tampil saat data sudah punya foto | `resources/views/components/form/image.blade.php` |
 | 10 | Daftar berita di admin menampilkan berita tertua di atas | Melihat tangkapan layar daftar berita | Seeder menyimpan data contoh dengan urutan terbalik, supaya yang terbaru mendapat id terbesar | `database/seeders/DatabaseSeeder.php` |
 | 11 | Pengujian halaman publik gagal setelah halaman memakai database, karena tabelnya belum dibuat | `php artisan test` | Ditambah `RefreshDatabase` dan seeder di penyiapan uji. Isi pernyataan ujinya tidak diubah. | `tests/Feature/PublicPagesTest.php`, `tests/Feature/ExampleTest.php` |
+| 12 | Menyimpan data dengan foto menghasilkan 500 di versi online, padahal berhasil di komputer lokal. Vercel tidak meneruskan `AWS_ACCESS_KEY_ID` dan `AWS_SECRET_ACCESS_KEY` ke dalam kontainer. | Uji unggah foto di alamat online, lalu membaca log Vercel: "Could not load credentials". Gambar: `docs/screenshots/online/13-kesalahan-500-sebelum-perbaikan.png` | Nama variabelnya diganti menjadi `S3_ACCESS_KEY` dan `S3_SECRET_KEY` | `config/filesystems.php`, `.env.example` |
 
 ## Pelajaran
 
 - Desain dari agen perlu dicocokkan lagi dengan PRD, terutama nama role, kategori, dan aturan data.
 - Pengujian menemukan kesalahan yang tidak terlihat di layar (nomor 7).
 - Pemeriksaan di browser menemukan kesalahan yang tidak tertangkap pengujian (nomor 8 sampai 10).
+- Aplikasi yang lancar di komputer lokal tetap perlu diuji di alamat online (nomor 12).
